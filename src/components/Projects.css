@@ -1,0 +1,174 @@
+/* ===== SECTION BASE ===== */
+
+.section-wrapper {
+  width: 100%;
+  padding: 100px 8%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section-box {
+  width: 100%;
+  max-width: 1100px;
+  background: linear-gradient(145deg, #111, #1c1c1c);
+  border-radius: 20px;
+  padding: 40px 30px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== HEADING ===== */
+
+.section-wrapper h2 {
+  font-size: 32px;
+  color: #ffcc00;
+  margin-bottom: 50px;
+  text-align: center;
+  position: relative;
+}
+
+.section-wrapper h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #ff00cc, #3333ff);
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 10px;
+}
+
+/* ===== PROJECT SCROLL ROW ===== */
+
+.projects-scroll {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 10px 0;
+  scroll-behavior: smooth;
+}
+
+.projects-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.projects-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, #ff00cc, #ffcc00);
+  border-radius: 10px;
+}
+
+/* ===== CARD DESIGN (PROPER SIZE) ===== */
+
+.card {
+  width: 180px;
+  min-width: 180px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+  transition: 0.3s ease;
+  border: 1px solid rgba(255, 204, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(255, 204, 0, 0.3);
+}
+
+/* ===== IMAGE FIX ===== */
+
+.card img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 12px;   /* square soft look */
+  margin: 0 auto 15px;
+  display: block;
+}
+
+/* ===== TITLE ===== */
+
+.card h3 {
+  color: #fff;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+/* ===== DESCRIPTION ===== */
+
+.card p {
+  color: #ccc;
+  font-size: 13px;
+  margin-bottom: 15px;
+  min-height: 40px;
+}
+
+/* ===== BUTTONS ===== */
+
+.card-links {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.card-links a {
+  text-decoration: none;
+  padding: 6px 12px;
+  font-size: 11px;
+  border-radius: 20px;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+/* Demo Button */
+
+.card-links a:first-child {
+  background: linear-gradient(90deg, #ff00cc, #ffcc00);
+  color: #000;
+}
+
+.card-links a:first-child:hover {
+  opacity: 0.85;
+}
+
+/* Code Button */
+
+.card-links a:last-child {
+  border: 1.5px solid #ffcc00;
+  color: #ffcc00;
+}
+
+.card-links a:last-child:hover {
+  background: #ffcc00;
+  color: #000;
+}
+
+/* ===== SECTION GAP BETWEEN ALL ===== */
+
+#about,
+#skills,
+#projects,
+#contact {
+  margin-top: 120px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 600px) {
+  .card {
+    width: 150px;
+    min-width: 150px;
+  }
+
+  .card img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .section-wrapper {
+    padding: 80px 5%;
+  }
+}

@@ -1,0 +1,78 @@
+/* ===== About Section ===== */
+.section-box {
+  background: rgba(0,0,0,0.85); /* dark translucent background */
+  border-radius: 15px;
+  padding: 3rem 2rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+/* ===== Section Heading ===== */
+.section-box h2 {
+  font-size: 2.5rem;
+  color: #facc15;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+/* Optional underline effect */
+.section-box h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #8b5cf6, #ec4899, #f43f5e);
+  border-radius: 2px;
+  margin: 0.5rem auto 0;
+}
+
+/* ===== Profile Image ===== */
+.section-box img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1.5rem;
+  border: 4px solid #facc15;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section-box img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* ===== Paragraph Text ===== */
+.section-box p {
+  font-size: 1.1rem;
+  color: #f3f4f6;
+  line-height: 1.8;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .section-box {
+    padding: 2rem 1.5rem;
+  }
+  
+  .section-box h2 {
+    font-size: 2rem;
+  }
+
+  .section-box img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .section-box p {
+    font-size: 1rem;
+  }
+}

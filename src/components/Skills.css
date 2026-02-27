@@ -1,0 +1,127 @@
+/* ===== SECTION WRAPPER ===== */
+
+.section-wrapper {
+  margin-bottom: 120px;
+  display: flex;
+  justify-content: center;
+}
+
+/* ===== SMALL BACKGROUND BOX ===== */
+
+.section-box {
+  width: 100%;
+  max-width: 820px;
+  background: #1a1a1a;
+  border-radius: 16px;
+  padding: 35px 30px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== HEADING ===== */
+
+.section-box h2 {
+  text-align: center;
+  font-size: 26px;
+  color: #ffcc00;
+  margin-bottom: 35px;
+}
+
+.section-box h2::after {
+  content: "";
+  width: 50px;
+  height: 3px;
+  background: #ffcc00;
+  display: block;
+  margin: 8px auto 0;
+  border-radius: 10px;
+}
+
+/* ===== GRID LAYOUT ===== */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  justify-items: center;
+}
+
+/* ===== SKILL CARD ===== */
+
+.skill-card {
+  width: 150px;
+  background: #222;
+  border-radius: 12px;
+  padding: 18px 15px;
+  text-align: center;
+  border: 1px solid rgba(255, 204, 0, 0.4);
+  transition: 0.3s ease;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+
+  overflow: hidden;   /* 🔥 important */
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== ICON FIX ===== */
+
+.skill-card img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* ===== TITLE ===== */
+
+.skill-card h3 {
+  font-size: 14px;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+/* ===== PROGRESS BAR ===== */
+
+.skill-bar {
+  width: 100%;
+  height: 6px;
+  background: #333;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.skill-bar span {
+  display: block;
+  height: 100%;
+  width: var(--skill-level);
+  background: #ffcc00;
+  border-radius: 10px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 800px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-box {
+    padding: 25px 15px;
+  }
+
+  .skill-card {
+    width: 140px;
+  }
+}

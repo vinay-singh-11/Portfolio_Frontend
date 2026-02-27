@@ -1,0 +1,9 @@
+/* ===== FORCE SECTION GAP ===== */
+
+#about,
+#skills,
+#projects,
+#contact {
+  margin-top: 120px;
+  margin-bottom: 120px;
+}
